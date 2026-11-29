@@ -1,1 +1,1 @@
-{"versionCode":1796000202,"versionName":"2.0.2","url":"https://raw.githubusercontent.com/lengfeng5888/dcmm-update/main/deadcells-mod-manager.apk","minVersionCode":1796000080,"note":"修复带新皮肤/新特效的模组必崩：mods.apk zip 中央目录偏移写错，导致新增文件不可见（Resource file not found）"}
+{"versionCode":1796000204,"versionName":"2.0.4","url":"https://raw.githubusercontent.com/lengfeng5888/dcmm-update/main/deadcells-mod-manager.apk","minVersionCode":1796000080,"note":"修复带新皮肤/新特效模组安装后进游戏必闪退的问题；模组数据书自动按官方基底合并；渠道服安装改为一步「安装并启动」"}
